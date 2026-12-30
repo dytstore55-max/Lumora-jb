@@ -1,1 +1,2 @@
 # Lumora-jb
+DOCTYPE html>.
